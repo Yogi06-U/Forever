@@ -30,7 +30,7 @@ A full-stack e-commerce web application built with the **MERN stack**. This proj
 1⃣ **Clone the repos:**
 
 ```bash
-git clone https://github.com/saivivek45/forever.git
+git clone https://github.com/Yogi06-U/Forever
 ```
 
 2⃣ **Install dependencies:**
